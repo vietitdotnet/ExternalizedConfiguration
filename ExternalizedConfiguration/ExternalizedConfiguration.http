@@ -1,0 +1,6 @@
+@ExternalizedConfiguration_HostAddress = http://localhost:5278
+
+GET {{ExternalizedConfiguration_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###

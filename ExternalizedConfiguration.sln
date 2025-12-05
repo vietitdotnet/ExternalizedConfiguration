@@ -1,0 +1,25 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.14.36623.8 d17.14
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "ExternalizedConfiguration", "ExternalizedConfiguration\ExternalizedConfiguration.csproj", "{EFBDBAE6-FDA4-4B59-A5BC-1B0EC8DD3267}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{EFBDBAE6-FDA4-4B59-A5BC-1B0EC8DD3267}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{EFBDBAE6-FDA4-4B59-A5BC-1B0EC8DD3267}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{EFBDBAE6-FDA4-4B59-A5BC-1B0EC8DD3267}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{EFBDBAE6-FDA4-4B59-A5BC-1B0EC8DD3267}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {B45AB8D9-F59F-4888-82D7-38F3AAE28059}
+	EndGlobalSection
+EndGlobal
